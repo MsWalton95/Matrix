@@ -1,0 +1,41 @@
+$red1: lightcoral;
+$red2: rgb(200, 50, 50);
+* {
+  box-sizing: border-box; /* Ensures consistent box model behavior */
+  margin: 0;             /* Resets default margins */
+  padding: 0;            /* Resets default padding */
+  font-family: sans-serif; /* Applies a default font */
+}
+
+#box{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: nowrap;
+}
+
+.pill{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 50vw;
+    height: 100vh;
+}
+
+#blue{
+    background-color: aqua;
+    &:hover{
+        background-color: blue;
+    }
+}
+#red{
+    background-color: $red1;
+    &:hover{
+        animation: colorChange 5s infinite;
+    }
+}
+
+@keyframes colorChange {
+  from {background-color: $red1;}
+  to {background-color: $red2;}
+}
